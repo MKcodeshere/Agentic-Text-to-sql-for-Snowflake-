@@ -1,0 +1,6 @@
+snowflake-connector-python
+openai
+python-dotenv
+pandas
+streamlit
+tabulate
